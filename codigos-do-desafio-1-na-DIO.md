@@ -7,8 +7,32 @@ X = A + B
 console.log(`X = ${X}`)
 //Saida: X = 15
 
-# 1 feira
+### 1 feira; resposta 2
+let A;
+let B;
+function sum(A,B){
+  x = A + B
+}
+sum(11,7)
+console.log(`X =  ${x}`)
+sum(-11,6)
+console.log(`X =  ${x}`)
+sum(11,-6)
+console.log(`X =  ${x}`)
+sum(10,7)
+console.log(`X =  ${x}`)
 
+### resposta 3 do desafio 1:feira
+
+const SomarDosValores = (A, B) => {
+  X = A + B
+  console.log(`X = ${X}`)
+}
+SomarDosValores(11,7)
+SomarDosValores(-11,6)
+SomarDosValores(11,-2)
+
+![](https://i.imgur.com/vAQlxzu.png)
 
 
 
@@ -33,6 +57,11 @@ let valor3 = parseFloat(gets());
 let salary = parseFloat(valor2 * valor3).toFixed(2); // Digite aqui o calculo do salário
 console.log("NUMBER =  " + valor1);
 console.log("SALARY = U$ " + salary);
+
+### Explicação:
+Passando o valor das variáveis valor2 e valor 3 dentro da execução de salary o resultado já estará em casa decimal (.toFixed(2))
+
+Obs: se o exercício estiver sendo corrigido por computador, não esqueça de escrever na saída (console.log) exatamente como pedido.
 
 ### para testar
  https://www.w3schools.com/jsref/tryit.asp?filename=tryjsref_text_value
