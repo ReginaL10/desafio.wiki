@@ -1,4 +1,5 @@
-# 1~~feira
+# respostas dos desafios
+####  1~feira 1
 let A = 10
 let B = 5
 
@@ -34,6 +35,47 @@ SomarDosValores(11,-2)
 
 ![](https://i.imgur.com/vAQlxzu.png)
 
+### desafio 2: resposta
+
+esposta:
+
+import java.io.BufferedReader;
+
+import java.io.InputStreamReader;
+
+import java.io.IOException;
+
+import java.util.StringTokenizer;
+
+public class MinhaPrimeiraClasse {
+
+public static void main(String[] args) throws IOException {
+
+  BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+
+  StringTokenizer st = new StringTokenizer(br.readLine());
+
+  int a = Integer.parseInt(st.nextToken());
+
+  st = new StringTokenizer(br.readLine());
+
+  int b = Integer.parseInt(st.nextToken());
+
+  int total = a * b;  
+
+  System.out.println("PROD = " + total);
+
+}
+
+}  
+
+### Explicação:
+
+Note que apenas recebemos os inteiros a e b, e então fazemos a multiplicação na variável total, assim, o resultado sempre será o produto entre os dois números.
+
+int soma = a + b;
+int subtracao = a - b;
+int multiplicacao = a * b;
 
 
 ### desafio 3
